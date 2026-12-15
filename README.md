@@ -8,3 +8,6 @@ https://mograstudioapps-ctrl.github.io
 - `app-ads.txt`: the line AdMob gave (16 Nov 2026). AdMob checks it once the games are on Google Play with this website as the developer website.
 
 Source of truth for game behaviour: the `mogra-studio` repository.
+
+Keep the `google-site-verification` meta tag in `index.html`: it proves to Google Search Console
+(and Play Console) that Mogra Studio owns this website. Removing it loses the verification.
