@@ -13,3 +13,5 @@ a { color: var(--accent); }
 .card { background: var(--panel); border-radius: 14px; padding: 16px 18px; margin: 16px 0; }
 .muted { font-size: 15px; color: #6b5f80; }
 footer { max-width: 760px; margin: 0 auto; padding: 0 16px 40px; font-size: 15px; color: #6b5f80; }
+.play { display: inline-block; background: #3b1a6b; color: #fff; text-decoration: none; font-weight: 700; font-size: 16px; padding: 9px 16px; border-radius: 10px; margin-top: 4px; }
+.soon { margin-bottom: 0; font-size: 15px; font-weight: 700; color: #6b5f80; }
